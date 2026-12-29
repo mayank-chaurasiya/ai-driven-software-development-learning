@@ -19,6 +19,7 @@ Desktop.ini
 
 # Environment and secrets
 .env
+.mcp.json
 .env.*
 !.env.example
 *.pem
