@@ -1,0 +1,11 @@
+{
+  "servers": {
+    "bold-builder": {
+      "type": "http",
+      "url": "https://tech.miristan.com/api/hs/v1/mcp",
+      "headers": {
+        "Authorization": "Bearer mbk_U1bh92ewPYPSJe5mrm7XGYlErS8BlwQ818moAVuCvfQ"
+      }
+    }
+  }
+}
