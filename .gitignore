@@ -92,3 +92,5 @@ pip-wheel-metadata/
 *.tar
 *.tar.gz
 *.tgz
+
+agri-platform/
